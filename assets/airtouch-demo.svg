@@ -1,0 +1,57 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#09111F"/>
+      <stop offset="1" stop-color="#10263A"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="120" y1="110" x2="1160" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#121A2B" stop-opacity="0.96"/>
+      <stop offset="1" stop-color="#0D1422" stop-opacity="0.96"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="14" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="1 0 0 0 0
+                                                     0 0.85 0 0 0.1
+                                                     0 0 1 0 0.2
+                                                     0 0 0 0.9 0" />
+    </filter>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <circle cx="240" cy="150" r="110" fill="#1B5FFF" fill-opacity="0.16" filter="url(#glow)"/>
+  <circle cx="1080" cy="120" r="150" fill="#00C2A8" fill-opacity="0.12" filter="url(#glow)"/>
+  <circle cx="1060" cy="580" r="180" fill="#00A3FF" fill-opacity="0.08" filter="url(#glow)"/>
+
+  <rect x="90" y="80" width="1100" height="560" rx="28" fill="url(#panel)" stroke="#2C5B7A" stroke-width="2"/>
+  <rect x="110" y="102" width="1060" height="72" rx="18" fill="#0F1928" stroke="#2B4C63" stroke-width="1.5"/>
+
+  <text x="140" y="146" fill="#E8F6FF" font-size="34" font-family="Segoe UI, Arial, sans-serif" font-weight="700">AirTouch Controller</text>
+  <text x="140" y="162" fill="#79D8FF" font-size="16" font-family="Segoe UI, Arial, sans-serif">Webcam hand control for mouse, system shortcuts, and fast navigation</text>
+
+  <rect x="120" y="200" width="330" height="360" rx="22" fill="#101B2B" stroke="#274A61"/>
+  <rect x="475" y="200" width="330" height="360" rx="22" fill="#101B2B" stroke="#274A61"/>
+  <rect x="830" y="200" width="320" height="360" rx="22" fill="#101B2B" stroke="#274A61"/>
+
+  <text x="150" y="246" fill="#00D1FF" font-size="24" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Mouse Commands</text>
+  <text x="150" y="290" fill="#FFFFFF" font-size="18" font-family="Segoe UI, Arial, sans-serif">Point index finger = move cursor</text>
+  <text x="150" y="328" fill="#FFFFFF" font-size="18" font-family="Segoe UI, Arial, sans-serif">Thumb touches index = left click</text>
+  <text x="150" y="366" fill="#FFFFFF" font-size="18" font-family="Segoe UI, Arial, sans-serif">Pinch twice quickly = double click</text>
+  <text x="150" y="404" fill="#FFFFFF" font-size="18" font-family="Segoe UI, Arial, sans-serif">Index + middle up = scroll</text>
+  <text x="150" y="460" fill="#7FD9FF" font-size="15" font-family="Segoe UI, Arial, sans-serif">Hold gestures steady for best results</text>
+
+  <text x="505" y="246" fill="#00D1FF" font-size="24" font-family="Segoe UI, Arial, sans-serif" font-weight="700">System Commands</text>
+  <text x="505" y="290" fill="#FFFFFF" font-size="18" font-family="Segoe UI, Arial, sans-serif">Open hand then fist = back</text>
+  <text x="505" y="328" fill="#FFFFFF" font-size="18" font-family="Segoe UI, Arial, sans-serif">Open hand twice = show desktop</text>
+  <text x="505" y="366" fill="#FFFFFF" font-size="18" font-family="Segoe UI, Arial, sans-serif">Three fingers up = Alt + Tab</text>
+  <text x="505" y="404" fill="#FFFFFF" font-size="18" font-family="Segoe UI, Arial, sans-serif">Swipe left = previous page</text>
+  <text x="505" y="460" fill="#7FD9FF" font-size="15" font-family="Segoe UI, Arial, sans-serif">Press q in the app window to quit</text>
+
+  <text x="860" y="246" fill="#00D1FF" font-size="24" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Finger Guide</text>
+  <text x="860" y="290" fill="#FFFFFF" font-size="18" font-family="Segoe UI, Arial, sans-serif">Open hand = idle / reset</text>
+  <text x="860" y="328" fill="#FFFFFF" font-size="18" font-family="Segoe UI, Arial, sans-serif">Fist = stop and back trigger</text>
+  <text x="860" y="366" fill="#FFFFFF" font-size="18" font-family="Segoe UI, Arial, sans-serif">Index only = move cursor</text>
+  <text x="860" y="404" fill="#FFFFFF" font-size="18" font-family="Segoe UI, Arial, sans-serif">Index + middle = scroll mode</text>
+
+  <rect x="110" y="590" width="1060" height="44" rx="12" fill="#0F1928" stroke="#274A61"/>
+  <text x="140" y="618" fill="#C7EFFF" font-size="18" font-family="Segoe UI, Arial, sans-serif">Move your hand in front of the webcam and the overlay updates live in real time.</text>
+</svg>
