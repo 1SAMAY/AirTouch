@@ -1,0 +1,11 @@
+{
+  "camera_index": 0,
+  "screen_margin": 120,
+  "smooth_factor": 0.22,
+  "scroll_amount": 120,
+  "back_window_s": 1.0,
+  "tap_window_s": 0.45,
+  "open_hand_window_s": 1.0,
+  "swipe_window_s": 0.35,
+  "swipe_threshold_px": 140
+}
